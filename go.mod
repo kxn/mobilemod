@@ -1,6 +1,6 @@
 module github.com/kxn/mobilemod
 
-go 1.25.0
+go 1.26.0
 
 toolchain go1.27.4
 
@@ -9,7 +9,7 @@ require (
 	github.com/larksuite/oapi-sdk-go/v3 v3.13.0
 	github.com/yuin/gopher-lua v1.1.1
 	go.bug.st/serial v1.8.0
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/sys v0.45.0
 )
 
